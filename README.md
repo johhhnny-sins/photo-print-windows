@@ -2,7 +2,7 @@
 
 ![Two hands holding a printed photo next to the words Print Photos](images/banner.png)
 
-Photo Print is a small Windows tool that prints 1, 2 or 4 photos per sheet, with or without borders, on the printer you already have. You see the sheet before you print it. It does only that: there are no stickers, templates or accounts, and there is nothing to install. Your photos stay on your PC and are never changed.
+Photo Print is a small Windows tool that puts several photos on one sheet and prints them on the printer you already have: 2 or 4 per sheet, or in real sizes such as 4 × 6 in, with cutting marks. You see the sheet before you print it. There are no stickers, templates or accounts, and there is nothing to install. Your photos stay on your PC and are never changed.
 
 <p align="center">
 <a href="../../archive/refs/heads/main.zip"><img src="https://img.shields.io/badge/Download_for_Windows_%28ZIP%29-A8327D?style=for-the-badge&logo=windows&logoColor=white" alt="Download for Windows (ZIP)" height="46"></a>
@@ -11,16 +11,19 @@ Photo Print is a small Windows tool that prints 1, 2 or 4 photos per sheet, with
 </p>
 
 > [!NOTE]
-> **Early version (0.1).** Print one sheet first and check the colours and edges before you print many.
+> **Early version (0.1).** Print one sheet first and check the colors, edges and sizes before you print many.
 
-![The window: photos on the left, the sheet in the middle, paper settings on the right](images/window.png)
+![The window: photos on the left, a sheet with two 10 × 15 cm photos and cutting marks in the middle, settings on the right](images/window.png)
 
 ## What has been tested
 
 | Setup | Status |
 |---|---|
-| Epson L8050 over Wi-Fi, Windows 11 | The driver accepts all 7 paper sizes. Number and size of sheets checked in a file. **Printing on paper: not tested yet.** |
-| Brother HL-1210W and Microsoft Print to PDF, Windows 11 | The same automatic checks |
+| Epson L8050 over Wi-Fi, Windows 11 | Printed by the author on A4 glossy paper, borderless. On that paper, full color was too red and 85% strength looked right. The driver accepts all 7 paper sizes. |
+| Real sizes (10 × 15 cm, 35 × 45 mm and others) | Exact in the file sent to the printer. **Not measured on paper yet.** |
+| Brother HL-1210W and Microsoft Print to PDF, Windows 11 | Automatic checks only: number and size of sheets, options accepted by the driver |
+| JPG, PNG, WebP, AVIF, GIF, BMP, TIFF, PDF, and files with a wrong extension | Opened and compared with the sheet sent to the printer |
+| HEIC | Not tested |
 | Other printers | Not tested. The list of papers and options comes from your printer's driver. |
 | Windows 10 | Not tested |
 
@@ -28,8 +31,12 @@ Photo Print is a small Windows tool that prints 1, 2 or 4 photos per sheet, with
 
 | Step | What happens |
 |---|---|
-| Arranges | 1, 2 or 4 photos per sheet. Photos are turned to fit the paper. |
-| Fits | **Fill sheet** cuts off the edges that do not fit. **Whole photo** cuts nothing and leaves white space. |
+| Opens any photo | It looks at the content of the file, not at its extension. A PDF adds all its pages. Your files are not converted or changed. |
+| Arranges | The whole sheet, 2 or 4 per sheet, or a real size: 10 × 15 cm (4 × 6 in), 13 × 18 cm (5 × 7 in), 9 × 13 cm (3.5 × 5 in), ID 35 × 45 mm, ID 51 × 51 mm (2 × 2 in) |
+| Marks where to cut | With a real size, small lines around the photos show where to cut |
+| Fits | **Fill** cuts off the edges that do not fit; drag the photo to choose what stays. **Whole photo** cuts nothing and leaves white space. |
+| Counts | **−** and **+** under each photo: for example, 3 of the first and 1 of the second |
+| Calms the colors | **Strength** below 100% helps when your paper makes the colors too strong |
 | Asks the printer | If your printer cannot print borderless on that paper, it tells you before you print |
 | Warns | Tells you when a photo is too small for the paper and may look blurry |
 | Remembers | Printer, paper and layout are the same next time |
@@ -43,7 +50,7 @@ Paper sizes: A4, Letter, A5, 10 × 15 cm (4 × 6 in), 13 × 18 cm (5 × 7 in), 2
 | Windows 10 or 11 | Yes | Tested on Windows 11 |
 | Windows PowerShell 5.1 | Yes | Included in Windows |
 | A printer installed in Windows, with its own driver | Yes | From the printer maker's website. Borderless and photo paper types appear only if the driver offers them. |
-| HEIC and WebP support | Optional | Only for those files: "HEIF Image Extensions" and "WebP Image Extensions" in the Microsoft Store |
+| HEIC, AVIF and WebP support | Optional | Many PCs already have it. If a file does not open, the message says what to install from the Microsoft Store: "HEIF Image Extensions", "AV1 Video Extension" or "WebP Image Extensions". |
 | Internet connection | Only to download | |
 
 ## Quick start
@@ -52,9 +59,11 @@ Paper sizes: A4, Letter, A5, 10 × 15 cm (4 × 6 in), 13 × 18 cm (5 × 7 in), 2
 
 1. Extract the whole ZIP. Do not run it from inside the archive.
 2. Open **Start.bat**. Windows may show a warning, because the file comes from the internet.
-3. Drop your photos into the window, or press **+ Add photos**.
-4. Choose the paper, the paper type and how many photos go on a sheet.
+3. Drop your photos into the window, or press **+ Add files**. Folders and PDF files work too.
+4. Choose the paper, the paper type and the photo size.
 5. Look at the sheet, then press **Print**.
+
+**To open photos with a right-click:** run **Add to Send To.bat** once. Then select photos in Windows, right-click, **Show more options**, **Send to**, **Photo Print**. To remove it, run `photo-print.ps1 -SendTo off` as shown below.
 
 The window is in English, or in Romanian on a Romanian Windows.
 
@@ -65,10 +74,12 @@ git clone https://github.com/johhhnny-sins/photo-print-windows
 cd photo-print-windows
 powershell -ExecutionPolicy Bypass -File .\photo-print.ps1 -List
 powershell -ExecutionPolicy Bypass -File .\photo-print.ps1 "C:\Photos\Trip" -Paper 4x6 -Simulate
+powershell -ExecutionPolicy Bypass -File .\photo-print.ps1 "C:\Photos\Trip" -Paper A4 -Size 4x6
 powershell -ExecutionPolicy Bypass -File .\photo-print.ps1 "C:\Photos\Trip" -Paper A4 -PerPage 4 -Copies 2
+powershell -ExecutionPolicy Bypass -File .\photo-print.ps1 -SendTo off
 ```
 
-The first argument is a photo, a folder or a pattern such as `"C:\Photos\*.jpg"`. You can give several.
+The first argument is a photo, a PDF, a folder of photos or a pattern such as `"C:\Photos\*.jpg"`. You can give several.
 
 - `-Simulate`: shows the paper, the number of sheets and any warnings, and prints nothing
 - `-List`: your printers, and the papers, types and qualities of one of them
@@ -76,7 +87,10 @@ The first argument is a photo, a folder or a pattern such as `"C:\Photos\*.jpg"`
 - `-Paper`: `A4`, `Letter`, `A5`, `4x6` or `10x15`, `5x7` or `13x18`, `8x10` or `20x25`, `3.5x5` or `9x13`
 - `-Type`, `-Quality`: a part of a name from `-List`. Without them, your printer's own preferences are used.
 - `-PerPage`: `1`, `2` or `4`. `-Copies`: `1` to `99`.
+- `-Size`: a real size with cutting marks: `4x6` or `10x15`, `5x7` or `13x18`, `3.5x5` or `9x13`, `35x45`, `2x2` or `51x51`. As many as fit go on each sheet. The last two are ID sizes and print up to 8 of each photo.
+- `-Color`: color strength in percent, `50` to `100`
 - `-Whole`: does not cut the photo. `-Margins`: white margin instead of borderless.
+- `-Window`: opens the window with these photos instead of printing them
 
 ## Use it with Claude Code, Codex or another AI CLI
 
@@ -93,11 +107,19 @@ The first argument is a photo, a folder or a pattern such as `"C:\Photos\*.jpg"`
 
 ## FAQ
 
-**How do I print 2 or 4 photos on one page in Windows?** Open **Start.bat**, drop the photos, press **2** or **4** under **Photos per sheet**, then **Print**.
+**How do I print 2 or 4 photos on one page in Windows?** Open **Start.bat**, drop the photos, choose **2 per sheet** or **4 per sheet** under **Photo size**, then press **Print**.
+
+**How do I print 4 × 6 photos on A4 or Letter paper?** Choose the A4 or Letter paper and **10 × 15 cm (4 × 6 in)** under **Photo size**. Two fit on each sheet, with marks for cutting. Borderless is turned off for real sizes, because it would enlarge them.
+
+**Can I print passport or ID photos?** You can print the size, 35 × 45 mm or 51 × 51 mm (2 × 2 in). The tool does not check the head size, background or other rules, which differ from country to country.
 
 **Why is a thin edge of my borderless photo missing?** Many drivers enlarge a borderless photo slightly, so that no white line is left. Use **Whole photo** or turn off **Borderless** if the edge matters.
 
-**It cuts off part of the photo.** The paper and the photo have different shapes. Choose **Whole photo** to keep everything.
+**It cuts off part of the photo.** The paper and the photo have different shapes. Drag the photo on the sheet to choose what stays, or choose **Whole photo** to keep everything.
+
+**Can it print WebP or HEIC files?** Yes, if Windows can open them. You do not have to convert them first.
+
+**SVG, TGA or Word files do not open.** Save them as JPG, PNG or PDF first.
 
 **The borderless option is grey, or it says the printer cannot do it.** That comes from the printer's driver. Install the driver from the printer maker, not only the one Windows adds, or choose another paper.
 
