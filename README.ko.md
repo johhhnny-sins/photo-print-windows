@@ -1,10 +1,10 @@
-# Windows에서 여러 사진을 한 페이지에 인쇄: 간단하게, 여백 없이, 미리 보기로 확인
+# Windows에서 여러 사진을 한 페이지에 인쇄: 가볍게, 여백 없이, 미리 보기로 확인
 
 ![인쇄한 사진을 두 손으로 들고 있는 모습과 Print Photos 제목](images/banner.png)
 
 [English](README.md) · [中文](README.zh-CN.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md) · [Français](README.fr.md) · [日本語](README.ja.md) · **한국어** · [Română](README.ro.md)
 
-Photo Print는 여러 사진을 용지 한 장에 배치해 지금 쓰는 프린터로 인쇄하는 작은 Windows 도구입니다. 한 장에 2장 또는 4장을 넣거나, 10 × 15cm(4 × 6인치) 같은 실제 크기로 재단선과 함께 인쇄할 수 있습니다. 인쇄하기 전에 용지 전체를 미리 볼 수 있습니다. 스티커나 템플릿, 계정이 없고 설치할 것도 없습니다. 사진은 PC에 그대로 남아 있으며 절대 수정되지 않습니다.
+Photo Print는 여러 사진을 용지 한 장에 배치해 지금 쓰는 프린터로 인쇄하는 작은 Windows 도구입니다. 한 장에 2장 또는 4장을 넣거나, 10 × 15cm(4 × 6인치) 같은 실제 크기로 재단선과 함께 인쇄할 수 있습니다. 인쇄하기 전에 용지 전체를 미리 볼 수 있습니다. 스티커나 템플릿, 계정이 없고 설치할 것도 없습니다. 사진은 PC에 그대로 남아 있으며 절대 수정되지 않습니다. 전체 다운로드 크기는 0.6 MB입니다.
 
 <p align="center">
 <a href="../../archive/refs/heads/main.zip"><img src="https://img.shields.io/badge/Download_for_Windows_%28ZIP%29-A8327D?style=for-the-badge&logo=windows&logoColor=white" alt="Download for Windows (ZIP)" height="46"></a>
@@ -99,6 +99,17 @@ powershell -ExecutionPolicy Bypass -File .\photo-print.ps1 -SendTo off
 [`AGENTS.md`](AGENTS.md)에 AI가 안전하게 인쇄하는 방법이 적혀 있습니다. Codex는 자동으로 읽고, Claude Code는 `CLAUDE.md`를 통해 불러옵니다. 다른 도구에서는 먼저 `AGENTS.md`를 읽으라고 하세요.
 
 > AGENTS.md를 읽어 줘. C:\Photos\Trip에 있는 사진을 4x6 용지에 인쇄하고 싶어. 시뮬레이션을 실행해서 결과를 설명하고, 인쇄하기 전에 먼저 나에게 물어봐.
+
+## 얼마나 작나요?
+
+| 도구 | 크기 | 측정한 대상 |
+|---|---|---|
+| **Photo Print** | **0.6 MB** | ZIP 전체. 프로그램 자체는 53 KB짜리 텍스트 파일 하나입니다. |
+| IrfanView 4.76 (64-bit) | 4.5 MB | 설치 프로그램 |
+| FastStone Image Viewer 8.5 | 12.5 MB | 설치 프로그램 |
+| Epson Photo+ 4.0.4.0 | 54 MB | 설치된 폴더, 파일 1,035개 |
+
+2026년 12월 30일에 측정했습니다. 다른 도구는 기능도 더 많습니다. IrfanView와 FastStone은 이미지 뷰어이고, Photo+에는 템플릿과 디스크 인쇄가 있습니다. Photo Print는 Windows 시작 때 실행되지 않으며 백그라운드에 아무것도 남기지 않습니다.
 
 ## 다른 도구
 

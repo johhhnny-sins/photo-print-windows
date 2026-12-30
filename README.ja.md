@@ -1,10 +1,10 @@
-# Windows で複数の写真を 1 枚の用紙に印刷：シンプル、フチなし、プレビュー付き
+# Windows で複数の写真を 1 枚の用紙に印刷：軽量、フチなし、プレビュー付き
 
 ![印刷した写真を両手で持っている様子と Print Photos の文字](images/banner.png)
 
 [English](README.md) · [中文](README.zh-CN.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md) · [Français](README.fr.md) · **日本語** · [한국어](README.ko.md) · [Română](README.ro.md)
 
-Photo Print は、複数の写真を 1 枚の用紙に並べ、お使いのプリンターで印刷する Windows 用の小さなツールです。1 枚に 2 面または 4 面で配置できるほか、10 × 15 cm（4 × 6 インチ）などの実寸でも、カット用の目印付きで印刷できます。印刷する前に用紙の仕上がりを確認できます。スタンプ、テンプレート、アカウント登録はなく、インストールも不要です。写真はパソコンの中に残り、変更されることはありません。
+Photo Print は、複数の写真を 1 枚の用紙に並べ、お使いのプリンターで印刷する Windows 用の小さなツールです。1 枚に 2 面または 4 面で配置できるほか、10 × 15 cm（4 × 6 インチ）などの実寸でも、カット用の目印付きで印刷できます。印刷する前に用紙の仕上がりを確認できます。スタンプ、テンプレート、アカウント登録はなく、インストールも不要です。写真はパソコンの中に残り、変更されることはありません。ダウンロードは全体で 0.6 MB です。
 
 <p align="center">
 <a href="../../archive/refs/heads/main.zip"><img src="https://img.shields.io/badge/Download_for_Windows_%28ZIP%29-A8327D?style=for-the-badge&logo=windows&logoColor=white" alt="Download for Windows (ZIP)" height="46"></a>
@@ -99,6 +99,17 @@ powershell -ExecutionPolicy Bypass -File .\photo-print.ps1 -SendTo off
 [`AGENTS.md`](AGENTS.md) に、AI が安全に印刷するための手順があります。Codex は自動で読み込み、Claude Code は `CLAUDE.md` 経由で読み込みます。ほかのツールでは、最初に `AGENTS.md` を読むように指示してください。
 
 > AGENTS.md を読んでください。C:\Photos\Trip の写真を 4x6 の用紙に印刷したいです。まずシミュレーションを実行して結果を説明し、印刷する前に必ず確認してください。
+
+## どれくらい小さい？
+
+| ツール | サイズ | 測定したもの |
+|---|---|---|
+| **Photo Print** | **0.6 MB** | ZIP 全体。プログラム本体は 53 KB のテキストファイル 1 つです。 |
+| IrfanView 4.76 (64-bit) | 4.5 MB | インストーラー |
+| FastStone Image Viewer 8.5 | 12.5 MB | インストーラー |
+| Epson Photo+ 4.0.4.0 | 54 MB | インストール後のフォルダー、1,035 ファイル |
+
+2026 年 12 月 30 日に測定。ほかのツールはできることも多く、IrfanView と FastStone は画像ビューアーで、Photo+ にはテンプレートやディスク印刷があります。Photo Print は Windows の起動時に立ち上がらず、バックグラウンドで動き続けるものもありません。
 
 ## ほかの選択肢
 

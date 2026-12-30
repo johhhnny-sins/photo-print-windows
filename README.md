@@ -1,10 +1,10 @@
-# Print Multiple Photos on One Page in Windows: Simple, Borderless, with a Preview
+# Print Multiple Photos on One Page in Windows: No Bloat, Borderless, with a Preview
 
 ![Two hands holding a printed photo next to the words Print Photos](images/banner.png)
 
 **English** · [中文](README.zh-CN.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Română](README.ro.md)
 
-Photo Print is a small Windows tool that puts several photos on one sheet and prints them on the printer you already have: 2 or 4 per sheet, or in real sizes such as 4 × 6 in, with cutting marks. You see the sheet before you print it. There are no stickers, templates or accounts, and there is nothing to install. Your photos stay on your PC and are never changed.
+Photo Print is a small Windows tool that puts several photos on one sheet and prints them on the printer you already have: 2 or 4 per sheet, or in real sizes such as 4 × 6 in, with cutting marks. You see the sheet before you print it. There are no stickers, templates or accounts, and there is nothing to install. Your photos stay on your PC and are never changed. The whole download is 0.6 MB.
 
 <p align="center">
 <a href="../../archive/refs/heads/main.zip"><img src="https://img.shields.io/badge/Download_for_Windows_%28ZIP%29-A8327D?style=for-the-badge&logo=windows&logoColor=white" alt="Download for Windows (ZIP)" height="46"></a>
@@ -99,6 +99,17 @@ The first argument is a photo, a PDF, a folder of photos or a pattern such as `"
 [`AGENTS.md`](AGENTS.md) tells the agent how to print safely. Codex reads it automatically, and Claude Code loads it through `CLAUDE.md`. In any other tool, ask it to read `AGENTS.md` first.
 
 > Read AGENTS.md. I want to print the photos from C:\Photos\Trip on 4x6 paper. Run the simulation, explain the result, and ask me before you print.
+
+## How small is it?
+
+| Tool | Size | What was measured |
+|---|---|---|
+| **Photo Print** | **0.6 MB** | The whole ZIP. The program itself is one text file of 53 KB. |
+| IrfanView 4.76 (64-bit) | 4.5 MB | The installer |
+| FastStone Image Viewer 8.5 | 12.5 MB | The installer |
+| Epson Photo+ 4.0.4.0 | 54 MB | The installed folder, 1,035 files |
+
+Measured on 30 December 2026. The other tools also do more: IrfanView and FastStone are image viewers, and Photo+ has templates and disc printing. Photo Print adds nothing to Windows startup and leaves no service running.
 
 ## Alternatives
 

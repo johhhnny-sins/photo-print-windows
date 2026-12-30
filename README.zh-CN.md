@@ -1,10 +1,10 @@
-# 在 Windows 上把多张照片打印在一页：简单、无边距、可预览
+# 在 Windows 上把多张照片打印在一页：轻量、无边距、可预览
 
 ![双手拿着一张打印好的照片，旁边是标题 Print Photos](images/banner.png)
 
 [English](README.md) · **中文** · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Română](README.ro.md)
 
-Photo Print 是一款 Windows 小工具，可以把多张照片排在一张纸上，用你现有的打印机打印：每页 2 张或 4 张，也可以按 4 × 6 英寸（10 × 15 厘米）等实际尺寸打印，并带有裁切线。打印前就能看到整页效果。它没有贴纸、模板，也不需要账号，更无需安装。照片始终留在你的电脑上，不会被修改。
+Photo Print 是一款 Windows 小工具，可以把多张照片排在一张纸上，用你现有的打印机打印：每页 2 张或 4 张，也可以按 4 × 6 英寸（10 × 15 厘米）等实际尺寸打印，并带有裁切线。打印前就能看到整页效果。它没有贴纸、模板，也不需要账号，更无需安装。照片始终留在你的电脑上，不会被修改。整个下载包只有 0.6 MB。
 
 <p align="center">
 <a href="../../archive/refs/heads/main.zip"><img src="https://img.shields.io/badge/Download_for_Windows_%28ZIP%29-A8327D?style=for-the-badge&logo=windows&logoColor=white" alt="Download for Windows (ZIP)" height="46"></a>
@@ -99,6 +99,17 @@ powershell -ExecutionPolicy Bypass -File .\photo-print.ps1 -SendTo off
 [`AGENTS.md`](AGENTS.md) 会告诉 AI 如何安全打印。Codex 会自动读取它，Claude Code 通过 `CLAUDE.md` 加载。使用其他工具时，请先让它阅读 `AGENTS.md`。
 
 > 阅读 AGENTS.md。我想把 C:\Photos\Trip 里的照片打印在 4x6 相纸上。先运行模拟，向我解释结果，打印之前先问我。
+
+## 它有多小？
+
+| 工具 | 大小 | 测量对象 |
+|---|---|---|
+| **Photo Print** | **0.6 MB** | 整个 ZIP。程序本身只是一个 53 KB 的文本文件。 |
+| IrfanView 4.76 (64-bit) | 4.5 MB | 安装程序 |
+| FastStone Image Viewer 8.5 | 12.5 MB | 安装程序 |
+| Epson Photo+ 4.0.4.0 | 54 MB | 安装后的文件夹，共 1,035 个文件 |
+
+测量日期：2026 年 12 月 30 日。其他工具的功能也更多：IrfanView 和 FastStone 是看图软件，Photo+ 提供模板和光盘打印。Photo Print 不会随 Windows 启动，也不会在后台运行任何服务。
 
 ## 其他选择
 

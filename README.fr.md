@@ -1,10 +1,10 @@
-# Imprimer plusieurs photos sur une page sous Windows : simple, sans bordure, avec aperçu
+# Imprimer plusieurs photos sur une page sous Windows : léger, sans bordure, avec aperçu
 
 ![Deux mains tiennent une photo imprimée à côté du titre Print Photos](images/banner.png)
 
 [English](README.md) · [中文](README.zh-CN.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md) · **Français** · [日本語](README.ja.md) · [한국어](README.ko.md) · [Română](README.ro.md)
 
-Photo Print est un petit outil Windows qui place plusieurs photos sur une feuille et les imprime sur l’imprimante que vous avez déjà : 2 ou 4 par feuille, ou en taille réelle, par exemple 10 × 15 cm, avec des repères de coupe. Vous voyez la feuille avant de l’imprimer. Il n’y a ni autocollants, ni modèles, ni compte à créer, et rien à installer. Vos photos restent sur votre PC et ne sont jamais modifiées.
+Photo Print est un petit outil Windows qui place plusieurs photos sur une feuille et les imprime sur l’imprimante que vous avez déjà : 2 ou 4 par feuille, ou en taille réelle, par exemple 10 × 15 cm, avec des repères de coupe. Vous voyez la feuille avant de l’imprimer. Il n’y a ni autocollants, ni modèles, ni compte à créer, et rien à installer. Vos photos restent sur votre PC et ne sont jamais modifiées. Le téléchargement complet pèse 0,6 MB.
 
 <p align="center">
 <a href="../../archive/refs/heads/main.zip"><img src="https://img.shields.io/badge/Download_for_Windows_%28ZIP%29-A8327D?style=for-the-badge&logo=windows&logoColor=white" alt="Download for Windows (ZIP)" height="46"></a>
@@ -99,6 +99,17 @@ Le premier argument est une photo, un PDF, un dossier de photos ou un motif comm
 [`AGENTS.md`](AGENTS.md) explique à l’agent comment imprimer sans risque. Codex le lit automatiquement et Claude Code le charge via `CLAUDE.md`. Dans tout autre outil, demandez-lui d’abord de lire `AGENTS.md`.
 
 > Lis AGENTS.md. Je veux imprimer les photos de C:\Photos\Trip sur du papier 10x15. Lance la simulation, explique-moi le résultat et demande-moi avant d’imprimer.
+
+## Combien pèse-t-il ?
+
+| Outil | Taille | Ce qui a été mesuré |
+|---|---|---|
+| **Photo Print** | **0,6 MB** | Le ZIP complet. Le programme lui-même est un seul fichier texte de 53 KB. |
+| IrfanView 4.76 (64-bit) | 4,5 MB | Le programme d’installation |
+| FastStone Image Viewer 8.5 | 12,5 MB | Le programme d’installation |
+| Epson Photo+ 4.0.4.0 | 54 MB | Le dossier installé, 1 035 fichiers |
+
+Mesuré le 30 décembre 2026. Les autres outils en font aussi davantage : IrfanView et FastStone sont des visionneuses d’images, et Photo+ propose des modèles et l’impression sur disque. Photo Print ne se lance pas au démarrage de Windows et ne laisse rien tourner en arrière-plan.
 
 ## Alternatives
 
