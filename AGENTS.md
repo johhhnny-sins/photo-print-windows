@@ -29,4 +29,5 @@ For more than one sheet, suggest printing one first, to check the colors, edges 
 - `Get-Ticket` asks the driver what it accepts. Do not assume what a printer can do.
 - PowerShell ignores case in variable names: `$P` and `$p` are the same variable.
 - New text goes in both languages of `$T`.
+- A change in `README.md` goes into all eight translations in the same commit. Commands, file names, numbers and links stay the same.
 - Test without printing: `powershell -NoProfile -ExecutionPolicy Bypass -File tests\test.ps1`, then again with `-Lang ro`.

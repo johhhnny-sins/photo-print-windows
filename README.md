@@ -2,6 +2,8 @@
 
 ![Two hands holding a printed photo next to the words Print Photos](images/banner.png)
 
+**English** · [中文](README.zh-CN.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Română](README.ro.md)
+
 Photo Print is a small Windows tool that puts several photos on one sheet and prints them on the printer you already have: 2 or 4 per sheet, or in real sizes such as 4 × 6 in, with cutting marks. You see the sheet before you print it. There are no stickers, templates or accounts, and there is nothing to install. Your photos stay on your PC and are never changed.
 
 <p align="center">
@@ -31,7 +33,7 @@ Photo Print is a small Windows tool that puts several photos on one sheet and pr
 
 | Step | What happens |
 |---|---|
-| Opens any photo | It looks at the content of the file, not at its extension. A PDF adds all its pages. Your files are not converted or changed. |
+| Opens photos and PDF | It looks at the content of the file, not at its extension. A PDF adds all its pages. Your files are not converted or changed. |
 | Arranges | The whole sheet, 2 or 4 per sheet, or a real size: 10 × 15 cm (4 × 6 in), 13 × 18 cm (5 × 7 in), 9 × 13 cm (3.5 × 5 in), ID 35 × 45 mm, ID 51 × 51 mm (2 × 2 in) |
 | Marks where to cut | With a real size, small lines around the photos show where to cut |
 | Fits | **Fill** cuts off the edges that do not fit; drag the photo to choose what stays. **Whole photo** cuts nothing and leaves white space. |
