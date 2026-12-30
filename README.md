@@ -21,7 +21,7 @@ Photo Print is a small Windows tool that puts several photos on one sheet and pr
 - **Free, also for your own paid photo work**: nothing to install and no account
 
 > [!NOTE]
-> **Early version (0.1).** Print one sheet first and check the colors, edges and sizes before you print many.
+> **Early version (0.1), testing is not finished.** It should work, but real sizes have not been measured on paper yet. Print one sheet first and check the colors, edges and sizes before you print many.
 
 ![The window: photos on the left, a sheet with two 10 × 15 cm photos and cutting marks in the middle, settings on the right](images/window.png)
 

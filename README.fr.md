@@ -21,7 +21,7 @@ Photo Print est un petit outil Windows qui place plusieurs photos sur une feuill
 - **Gratuit, même pour vos prestations photo payées** : rien à installer, aucun compte
 
 > [!NOTE]
-> **Première version (0.1).** Imprimez d’abord une seule feuille et vérifiez les couleurs, les bords et les dimensions avant d’en imprimer beaucoup.
+> **Première version (0.1), tests non terminés.** L’outil devrait fonctionner, mais les tailles réelles n’ont pas encore été mesurées sur papier. Imprimez d’abord une seule feuille et vérifiez les couleurs, les bords et les dimensions avant d’en imprimer beaucoup.
 
 ![La fenêtre : les photos à gauche, une feuille avec deux photos 10 × 15 cm et des repères de coupe au centre, les réglages à droite](images/window.png)
 

@@ -21,7 +21,7 @@ Photo Print e o unealtă mică pentru Windows care pune mai multe poze pe o foai
 - **Gratuit, și pentru ședințele tale plătite**: fără instalare și fără cont
 
 > [!NOTE]
-> **Versiune timpurie (0.1).** Tipărește întâi o singură foaie și verifică marginile, culorile și mărimea, abia apoi restul.
+> **Versiune timpurie (0.1), testele nu sunt terminate.** În principiu ar trebui să meargă, dar mărimile reale nu au fost încă măsurate pe hârtie. Tipărește întâi o singură foaie și verifică marginile, culorile și mărimea, abia apoi restul.
 
 ![Fereastra: pozele în stânga, o foaie cu două poze de 10 × 15 cm și linii de tăiere la mijloc, setările în dreapta](images/window.png)
 
