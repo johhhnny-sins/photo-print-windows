@@ -14,6 +14,12 @@ Photo Print 是一款 Windows 小工具，可以把多张照片排在一张纸�
 <a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/Leave_a_tip-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="打赏支持" height="46"></a>
 </p>
 
+**为什么选它**
+
+- **实际尺寸**：一张 A4 纸排两张 4 × 6 英寸照片，并标出裁切位置
+- **每张照片单独设定份数**：例如第一张 3 份、第二张 1 份，一次打印完成
+- **免费，你自己的收费摄影工作也可使用**：无需安装，也无需账号
+
 > [!NOTE]
 > **早期版本 (0.1)。** 大量打印之前，请先打印一张，检查颜色、边缘和尺寸。
 
@@ -126,7 +132,7 @@ Photo Print 的打开速度是 Epson Photo+ 的 6.5 倍。2026 年 12 月 30 日
 
 | 工具 | 适合的情况 |
 |---|---|
-| Windows“照片”应用（右键，**打印**） | 只打印一张照片，不想下载任何东西 |
+| Windows 自带功能（选中照片，右键，**打印**） | 无需下载即可快速打印，也能在一页上放多张照片 |
 | [Epson Photo+](https://www.epson.eu/en_EU/faq/KA-01495/contents) | 需要模板、贴纸、拼贴，或用 Epson 打印机在光盘和卡片上打印 |
 
 ## 常见问题

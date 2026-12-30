@@ -14,6 +14,12 @@ Photo Print is a small Windows tool that puts several photos on one sheet and pr
 <a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/Leave_a_tip-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="Leave a tip" height="46"></a>
 </p>
 
+**Why this one**
+
+- **Real sizes**: two 4 × 6 in photos on one A4 sheet, with marks that show where to cut
+- **Copies per photo**: for example, 3 of the first and 1 of the second, in one print
+- **Free, also for your own paid photo work**: nothing to install and no account
+
 > [!NOTE]
 > **Early version (0.1).** Print one sheet first and check the colors, edges and sizes before you print many.
 
@@ -126,7 +132,7 @@ Measured on 30 December 2026. The other tools also do more: IrfanView and FastSt
 
 | Tool | Better if you want |
 |---|---|
-| Windows Photos (right-click, **Print**) | One photo, without downloading anything |
+| Windows itself (select photos, right-click, **Print**) | A quick print without downloading anything, also with several photos on a page |
 | [Epson Photo+](https://www.epson.eu/en_EU/faq/KA-01495/contents) | Templates, stickers, collages, or printing on discs and ID cards with an Epson printer |
 
 ## FAQ

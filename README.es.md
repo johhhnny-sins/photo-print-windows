@@ -14,6 +14,12 @@ Photo Print es una pequeña herramienta para Windows que coloca varias fotos en 
 <a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/Leave_a_tip-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="Deja una propina" height="46"></a>
 </p>
 
+**Por qué esta**
+
+- **Tamaños reales**: dos fotos de 10 × 15 cm en una hoja A4, con marcas que indican por dónde cortar
+- **Copias por foto**: por ejemplo, 3 de la primera y 1 de la segunda, en una sola impresión
+- **Gratis, también para tus trabajos de foto pagados**: sin instalación ni cuenta
+
 > [!NOTE]
 > **Versión inicial (0.1).** Imprime primero una sola hoja y comprueba los colores, los bordes y el tamaño antes de imprimir muchas.
 
@@ -126,7 +132,7 @@ Medido el 30 de diciembre de 2026. Las otras herramientas también hacen más co
 
 | Herramienta | Mejor si quieres |
 |---|---|
-| Fotos de Windows (botón derecho, **Imprimir**) | Una sola foto, sin descargar nada |
+| El propio Windows (selecciona fotos, botón derecho, **Imprimir**) | Imprimir rápido sin descargar nada, también con varias fotos por página |
 | [Epson Photo+](https://www.epson.eu/en_EU/faq/KA-01495/contents) | Plantillas, pegatinas, collages o imprimir en discos y tarjetas con una impresora Epson |
 
 ## Preguntas frecuentes

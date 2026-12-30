@@ -14,6 +14,12 @@ Photo Print는 여러 사진을 용지 한 장에 배치해 지금 쓰는 프린
 <a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/Leave_a_tip-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="팁 보내기" height="46"></a>
 </p>
 
+**이 도구를 고르는 이유**
+
+- **실제 크기**: A4 한 장에 4 × 6인치 사진 두 장, 자를 위치 표시 포함
+- **사진별 장수**: 예를 들어 첫 번째 3장, 두 번째 1장을 한 번에 인쇄
+- **무료, 직접 맡은 유료 사진 작업에도 사용 가능**: 설치도 계정도 필요 없음
+
 > [!NOTE]
 > **초기 버전(0.1)입니다.** 많이 인쇄하기 전에 한 장만 먼저 인쇄해 색상, 가장자리, 크기를 확인하세요.
 
@@ -126,7 +132,7 @@ Photo Print는 Epson Photo+보다 6.5배 빨리 열립니다. 2026년 12월 30�
 
 | 도구 | 이런 경우에 더 좋습니다 |
 |---|---|
-| Windows 사진 앱(마우스 오른쪽 버튼, **인쇄**) | 아무것도 내려받지 않고 사진 한 장만 인쇄할 때 |
+| Windows 기본 기능(사진 선택, 마우스 오른쪽 버튼, **인쇄**) | 내려받지 않고 빠르게 인쇄할 때(한 페이지에 여러 장도 가능) |
 | [Epson Photo+](https://www.epson.eu/en_EU/faq/KA-01495/contents) | 템플릿, 스티커, 콜라주가 필요하거나 Epson 프린터로 디스크나 카드에 인쇄할 때 |
 
 ## 자주 묻는 질문

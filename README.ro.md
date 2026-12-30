@@ -14,6 +14,12 @@ Photo Print e o unealtă mică pentru Windows care pune mai multe poze pe o foai
 <a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/Leave_a_tip-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="Lasă un bacșiș" height="46"></a>
 </p>
 
+**De ce asta**
+
+- **Mărimi reale**: două poze 10 × 15 cm pe o foaie A4, cu linii care arată pe unde tai
+- **Copii pe fiecare poză**: de exemplu, 3 din prima și 1 din a doua, la o singură tipărire
+- **Gratuit, și pentru ședințele tale plătite**: fără instalare și fără cont
+
 > [!NOTE]
 > **Versiune timpurie (0.1).** Tipărește întâi o singură foaie și verifică marginile, culorile și mărimea, abia apoi restul.
 
@@ -126,7 +132,7 @@ Măsurat pe 30 decembrie 2026. Celelalte fac și mai multe: IrfanView și FastSt
 
 | Unealtă | Mai potrivită dacă vrei |
 |---|---|
-| Fotografii din Windows (clic dreapta, **Imprimare**) | O singură poză, fără să descarci nimic |
+| Windows, fără alt program (selectezi pozele, clic dreapta, **Imprimare**) | O tipărire rapidă, fără să descarci nimic, inclusiv cu mai multe poze pe pagină |
 | [Epson Photo+](https://www.epson.eu/en_EU/faq/KA-01495/contents) | Șabloane, stickere, colaje sau tipărire pe discuri și carduri, cu o imprimantă Epson |
 
 ## Întrebări frecvente
