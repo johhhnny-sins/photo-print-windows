@@ -4,6 +4,8 @@
 
 [English](README.md) · [中文](README.zh-CN.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md) · [Français](README.fr.md) · [日本語](README.ja.md) · **한국어** · [Română](README.ro.md)
 
+**가볍습니다. 1초 만에 열립니다. 사진을 끌어다 놓고, 용지를 확인하고, 인쇄하세요.**
+
 Photo Print는 여러 사진을 용지 한 장에 배치해 지금 쓰는 프린터로 인쇄하는 작은 Windows 도구입니다. 한 장에 2장 또는 4장을 넣거나, 10 × 15cm(4 × 6인치) 같은 실제 크기로 재단선과 함께 인쇄할 수 있습니다. 인쇄하기 전에 용지 전체를 미리 볼 수 있습니다. 스티커나 템플릿, 계정이 없고 설치할 것도 없습니다. 사진은 PC에 그대로 남아 있으며 절대 수정되지 않습니다. 전체 다운로드 크기는 0.6 MB입니다.
 
 <p align="center">
@@ -99,6 +101,15 @@ powershell -ExecutionPolicy Bypass -File .\photo-print.ps1 -SendTo off
 [`AGENTS.md`](AGENTS.md)에 AI가 안전하게 인쇄하는 방법이 적혀 있습니다. Codex는 자동으로 읽고, Claude Code는 `CLAUDE.md`를 통해 불러옵니다. 다른 도구에서는 먼저 `AGENTS.md`를 읽으라고 하세요.
 
 > AGENTS.md를 읽어 줘. C:\Photos\Trip에 있는 사진을 4x6 용지에 인쇄하고 싶어. 시뮬레이션을 실행해서 결과를 설명하고, 인쇄하기 전에 먼저 나에게 물어봐.
+
+## 얼마나 빨리 열리나요?
+
+| 도구 | 창이 나타날 때까지 걸린 시간 |
+|---|---|
+| **Photo Print** | **0.99초** |
+| Epson Photo+ 4.0.4.0 | 6.44초 |
+
+Photo Print는 Epson Photo+보다 6.5배 빨리 열립니다. 2026년 12월 30일에 번갈아 5번씩 실행한 중앙값입니다(Windows 11, AMD Ryzen 5 5600X, 메모리 32 GB). 용지가 나오는 속도는 프린터에 따라 다릅니다.
 
 ## 얼마나 작나요?
 

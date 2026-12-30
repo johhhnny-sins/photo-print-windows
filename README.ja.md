@@ -4,6 +4,8 @@
 
 [English](README.md) · [中文](README.zh-CN.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md) · [Français](README.fr.md) · **日本語** · [한국어](README.ko.md) · [Română](README.ro.md)
 
+**軽量。1 秒で起動。写真をドラッグして、仕上がりを見て、印刷するだけ。**
+
 Photo Print は、複数の写真を 1 枚の用紙に並べ、お使いのプリンターで印刷する Windows 用の小さなツールです。1 枚に 2 面または 4 面で配置できるほか、10 × 15 cm（4 × 6 インチ）などの実寸でも、カット用の目印付きで印刷できます。印刷する前に用紙の仕上がりを確認できます。スタンプ、テンプレート、アカウント登録はなく、インストールも不要です。写真はパソコンの中に残り、変更されることはありません。ダウンロードは全体で 0.6 MB です。
 
 <p align="center">
@@ -99,6 +101,15 @@ powershell -ExecutionPolicy Bypass -File .\photo-print.ps1 -SendTo off
 [`AGENTS.md`](AGENTS.md) に、AI が安全に印刷するための手順があります。Codex は自動で読み込み、Claude Code は `CLAUDE.md` 経由で読み込みます。ほかのツールでは、最初に `AGENTS.md` を読むように指示してください。
 
 > AGENTS.md を読んでください。C:\Photos\Trip の写真を 4x6 の用紙に印刷したいです。まずシミュレーションを実行して結果を説明し、印刷する前に必ず確認してください。
+
+## 起動はどれくらい速い？
+
+| ツール | ウィンドウが表示されるまでの時間 |
+|---|---|
+| **Photo Print** | **0.99 秒** |
+| Epson Photo+ 4.0.4.0 | 6.44 秒 |
+
+Photo Print は Epson Photo+ の 6.5 倍の速さで開きます。2026 年 12 月 30 日に交互に 5 回ずつ起動した中央値です（Windows 11、AMD Ryzen 5 5600X、メモリ 32 GB）。用紙が出てくる速さはプリンターによって変わります。
 
 ## どれくらい小さい？
 

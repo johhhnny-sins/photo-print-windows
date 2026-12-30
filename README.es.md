@@ -4,6 +4,8 @@
 
 [English](README.md) · [中文](README.zh-CN.md) · [हिन्दी](README.hi.md) · **Español** · [العربية](README.ar.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Română](README.ro.md)
 
+**Ligero. Se abre en 1 segundo. Arrastra las fotos, revisa la hoja, imprime.**
+
 Photo Print es una pequeña herramienta para Windows que coloca varias fotos en una hoja y las imprime en la impresora que ya tienes: 2 o 4 por hoja, o en tamaños reales como 10 × 15 cm, con marcas de corte. Ves la hoja antes de imprimirla. No tiene pegatinas, plantillas ni cuentas, y no hay que instalar nada. Tus fotos se quedan en tu PC y nunca se modifican. La descarga completa ocupa 0,6 MB.
 
 <p align="center">
@@ -99,6 +101,15 @@ El primer argumento es una foto, un PDF, una carpeta de fotos o un patrón como 
 [`AGENTS.md`](AGENTS.md) le explica al agente cómo imprimir de forma segura. Codex lo lee automáticamente y Claude Code lo carga a través de `CLAUDE.md`. En cualquier otra herramienta, pídele primero que lea `AGENTS.md`.
 
 > Lee AGENTS.md. Quiero imprimir las fotos de C:\Photos\Trip en papel de 10x15. Ejecuta la simulación, explícame el resultado y pregúntame antes de imprimir.
+
+## ¿Cuánto tarda en abrirse?
+
+| Herramienta | Tiempo hasta que aparece la ventana |
+|---|---|
+| **Photo Print** | **0,99 s** |
+| Epson Photo+ 4.0.4.0 | 6,44 s |
+
+Photo Print se abre 6,5 veces más rápido que Epson Photo+. Mediana de 5 arranques de cada programa, alternados, el 30 de diciembre de 2026: Windows 11, AMD Ryzen 5 5600X, 32 GB de memoria. La velocidad a la que sale el papel depende de tu impresora.
 
 ## ¿Cuánto ocupa?
 

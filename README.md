@@ -4,6 +4,8 @@
 
 **English** · [中文](README.zh-CN.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Română](README.ro.md)
 
+**No bloat. Opens in 1 second. Drop your photos, look at the sheet, print.**
+
 Photo Print is a small Windows tool that puts several photos on one sheet and prints them on the printer you already have: 2 or 4 per sheet, or in real sizes such as 4 × 6 in, with cutting marks. You see the sheet before you print it. There are no stickers, templates or accounts, and there is nothing to install. Your photos stay on your PC and are never changed. The whole download is 0.6 MB.
 
 <p align="center">
@@ -99,6 +101,15 @@ The first argument is a photo, a PDF, a folder of photos or a pattern such as `"
 [`AGENTS.md`](AGENTS.md) tells the agent how to print safely. Codex reads it automatically, and Claude Code loads it through `CLAUDE.md`. In any other tool, ask it to read `AGENTS.md` first.
 
 > Read AGENTS.md. I want to print the photos from C:\Photos\Trip on 4x6 paper. Run the simulation, explain the result, and ask me before you print.
+
+## How fast does it open?
+
+| Tool | Time until the window appears |
+|---|---|
+| **Photo Print** | **0.99 s** |
+| Epson Photo+ 4.0.4.0 | 6.44 s |
+
+Photo Print opens 6.5 times faster than Epson Photo+. Median of 5 starts of each, one after the other, on 30 December 2026: Windows 11, AMD Ryzen 5 5600X, 32 GB of memory. How fast the paper comes out depends on your printer.
 
 ## How small is it?
 

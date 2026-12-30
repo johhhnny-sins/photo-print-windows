@@ -4,6 +4,8 @@
 
 [English](README.md) · **中文** · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Română](README.ro.md)
 
+**轻量无负担。1 秒打开。拖入照片，查看页面，打印。**
+
 Photo Print 是一款 Windows 小工具，可以把多张照片排在一张纸上，用你现有的打印机打印：每页 2 张或 4 张，也可以按 4 × 6 英寸（10 × 15 厘米）等实际尺寸打印，并带有裁切线。打印前就能看到整页效果。它没有贴纸、模板，也不需要账号，更无需安装。照片始终留在你的电脑上，不会被修改。整个下载包只有 0.6 MB。
 
 <p align="center">
@@ -99,6 +101,15 @@ powershell -ExecutionPolicy Bypass -File .\photo-print.ps1 -SendTo off
 [`AGENTS.md`](AGENTS.md) 会告诉 AI 如何安全打印。Codex 会自动读取它，Claude Code 通过 `CLAUDE.md` 加载。使用其他工具时，请先让它阅读 `AGENTS.md`。
 
 > 阅读 AGENTS.md。我想把 C:\Photos\Trip 里的照片打印在 4x6 相纸上。先运行模拟，向我解释结果，打印之前先问我。
+
+## 打开有多快？
+
+| 工具 | 窗口出现所需时间 |
+|---|---|
+| **Photo Print** | **0.99 秒** |
+| Epson Photo+ 4.0.4.0 | 6.44 秒 |
+
+Photo Print 的打开速度是 Epson Photo+ 的 6.5 倍。2026 年 12 月 30 日测量，两者交替各启动 5 次，取中位数：Windows 11、AMD Ryzen 5 5600X、32 GB 内存。出纸速度取决于你的打印机。
 
 ## 它有多小？
 

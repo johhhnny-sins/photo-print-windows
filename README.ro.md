@@ -4,6 +4,8 @@
 
 [English](README.md) · [中文](README.zh-CN.md) · [हिन्दी](README.hi.md) · [Español](README.es.md) · [العربية](README.ar.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · **Română**
 
+**Fără bloat. Se deschide într-o secundă. Tragi pozele, te uiți la foaie, tipărești.**
+
 Photo Print e o unealtă mică pentru Windows care pune mai multe poze pe o foaie și le tipărește la imprimanta pe care o ai deja: câte 2 sau 4 pe foaie, ori la mărimi reale, de exemplu 10 × 15 cm, cu linii de tăiere. Vezi foaia înainte să o tipărești. Nu are stickere, șabloane sau conturi și nu trebuie instalat nimic. Pozele rămân pe PC-ul tău și nu sunt modificate. Toată descărcarea are 0,6 MB.
 
 <p align="center">
@@ -99,6 +101,15 @@ Primul argument e o poză, un PDF, un folder cu poze sau un model precum `"C:\Ph
 [`AGENTS.md`](AGENTS.md) îi spune agentului cum să tipărească în siguranță. Codex îl citește singur, iar Claude Code îl încarcă prin `CLAUDE.md`. În orice altă unealtă, cere-i întâi să citească `AGENTS.md`.
 
 > Citește AGENTS.md. Vreau să tipăresc pozele din C:\Photos\Trip pe hârtie 10x15. Rulează simularea, explică-mi rezultatul și întreabă-mă înainte să tipărești.
+
+## Cât de repede se deschide?
+
+| Unealtă | Timp până apare fereastra |
+|---|---|
+| **Photo Print** | **0,99 s** |
+| Epson Photo+ 4.0.4.0 | 6,44 s |
+
+Photo Print se deschide de 6,5 ori mai repede decât Epson Photo+. Mediana a 5 porniri pentru fiecare, pe rând, pe 30 decembrie 2026: Windows 11, AMD Ryzen 5 5600X, 32 GB de memorie. Cât de repede iese hârtia ține de imprimanta ta.
 
 ## Cât de mic e?
 
